@@ -10,8 +10,20 @@ jobs:
     runs-on:  ubuntu-latest 
 
     steps: 
-      - run: echo "Welcome to GitHub Actions"
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Welcome message
+        run: echo "Welcome to GitHub Actions"
               
-      - run: pwd
+      - name: Working Directory 
+        run: pwd
               
-      - run: ls -la
+      - name: Repository files
+        run: ls -la
+
+      - name: Git verison 
+        run: git --version
+
+      - name: linux operting system 
+        run: cat /etc/os-release
