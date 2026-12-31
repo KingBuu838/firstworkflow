@@ -10,8 +10,8 @@ jobs:
     runs-on:  ubuntu-latest 
 
     steps: 
-      - name: echo "Welcome to GitHub Actions"
+      - run: echo "Welcome to GitHub Actions"
               
-      - name: pwd
+      - run: pwd
               
-      - name: ls -la
+      - run: ls -la
